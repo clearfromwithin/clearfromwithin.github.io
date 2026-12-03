@@ -7,9 +7,9 @@ permalink: /blog
 
 12.3.26:
 ~ Doobie Bros @redondoBeach ~
-[video](https://youtu.be/Q539m05DK3s?is=nj15630HMJiF5qyr)
+[[video]](https://youtu.be/Q539m05DK3s?is=nj15630HMJiF5qyr)
 I was part of vip entrance volunteering group for Redondo beach life ranch a few years ago.  Doobies, Chris Isaak, Cody Jinks, Brad Paisley, Devon Allman, BlackBerry Smoke, Jack Johnson,..  The huuuge dudes from Tonga 🇹🇴 that were manning this  effort said “you got it Matt we go eat”.  😮 Nothing like denying big drunk dudes entrance that weren’t VIP for a band like The Doobies and enjoying it at the same time, but somehow I felt mostly like i did it.  Life-changing experience. Michael McDonald joined them for the whole set.  Was unreal. grateful to my friend Andi Curl that invited me.
-[blr bands](https://www.musicconnection.com/wp-content/uploads/2023/05/unnamed-2023-05-24T111428.410.jpg)
+[[blr bands]](https://www.musicconnection.com/wp-content/uploads/2023/05/unnamed-2023-05-24T111428.410.jpg)
 
 11.18.26:
 The earthly human experience is at a crossroads for software game makers and players.
