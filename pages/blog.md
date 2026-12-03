@@ -9,6 +9,7 @@ permalink: /blog
 https://youtu.be/Q539m05DK3s?is=nj15630HMJiF5qyr
 I was part of vip entrance volunteering group for Redondo beach life ranch a few years ago with Andi.  Doobies, Chris Isaak, Cody Jinks, Brad Paisley, Devon Allman, BlackBerry Smoke, Jack Johnson,..  The huuuge dudes from Tonga 🇹🇴 that were manning this  effort said “you got it Matt we go eat”.  😮 Nothing like denying big drunk dudes entrance that weren’t VIP for a band like this and enjoying it at the same time, but somehow I did it.  Life-changing experience. Michael McDonald joined them for the whole set.  Was unreal. grateful to my friend Andi Curl that invited me.
 https://www.musicconnection.com/wp-content/uploads/2023/05/unnamed-2023-05-24T111428.410.jpg
+
 11.18.26:
 The earthly human experience is at a crossroads for software game makers and players.
 GTA6 could be the last big budget title. The craft used to be arcane and only
